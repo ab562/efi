@@ -68,7 +68,7 @@
                 <key>RebaseRegions</key>
                 <false/>
                 <key>ResetHwSig</key>
-                <false/>
+                <true/>
                 <key>ResetLogoStatus</key>
                 <false/>
                 <key>SyncTableIds</key>
@@ -660,9 +660,9 @@
             <key>Debug</key>
             <dict>
                 <key>AppleDebug</key>
-                <false/>
+                <true/>
                 <key>ApplePanic</key>
-                <false/>
+                <true/>
                 <key>DisableWatchDog</key>
                 <true/>
                 <key>DisplayDelay</key>
@@ -674,7 +674,7 @@
                 <key>SysReport</key>
                 <false/>
                 <key>Target</key>
-                <integer>3</integer>
+                <integer>67</integer>
             </dict>
             <key>Entries</key>
             <array/>
@@ -782,6 +782,8 @@
                     <data></data>
                     <key>run-efi-updater</key>
                     <string>No</string>
+                    <key>rtc-blacklist</key>
+                    <data>WFk=</data>
                 </dict>
             </dict>
             <key>Delete</key>
@@ -806,6 +808,7 @@
                     <string>prev-lang:kbd</string>
                     <string>bluetoothExternalDongleFailed</string>
                     <string>bluetoothInternalControllerInfo</string>
+                    <string>rtc-blacklist</string>
                 </array>
             </dict>
             <key>LegacyOverwrite</key>
